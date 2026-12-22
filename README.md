@@ -20,9 +20,13 @@ This repository contains only original code. It has no firmware, no disc images 
 **You do this at your own risk.** A failed update can leave the radio unusable.
 
 - Only for **European** Navi 600/900 units and firmware **GM10.8V208**. The disc installs that version, whatever version you have now.
+- Opel used this same disc for the Astra J, Insignia A, Meriva B and Zafira Tourer (2012-2013), and the Cascada and Mokka (2013). This fix has
+  only been tested in an Insignia.
 - **Every update wipes** personal settings, the clock, favourites, stored destinations and the navigation calibration. Vehicle coding (such as
   the amplifier type) should survive, because the update scripts don't touch it, but check your speakers afterwards.
-- Connect a **battery charger**. What happens after a power loss during the update is unknown.
+  Save your POIs and address book to a USB stick first. The radio's manual explains how.
+- **Coming from an older version?** Opel says to use only the new 2014/15 map SD card after this update. An older card may stop working.
+- Connect a **battery charger**. Opel's service bulletin for this disc warns that any interruption permanently damages the radio.
 - Burn the unmodified factory image too, so you have a disc to go back to.
 - Optional: the toolkit credited below can build a disc that backs up the radio's memory to USB. It wasn't used or tested for this fix.
 - Don't combine this with other modifications of `ProcHMI`. The toolkit's iPod patch, for example, uses the same free space.
@@ -48,8 +52,9 @@ Then:
 
 1. Burn `PATCHED.iso` **as a disc image**, at low speed and with verification.
 2. Connect the charger, switch the ignition and radio on, remove any SD card or USB device. Insert the disc and confirm the update on the screen.
-3. Leave it alone until it has finished. The percentage may seem stuck for a while. The radio will reboot twice. Remove the disc only after the second reboot.
-4. Unlock the iPhone, plug it in and accept any prompt.
+3. Leave it alone until it has finished. Opel gives 10-12 minutes, and the percentage may seem stuck at 15 or 20%. The radio will reboot twice. If it stays off, press the power button. Remove the disc only after the second reboot.
+4. Put the map SD card back in. The radio may run another short update from it, so let that finish too.
+5. Unlock the iPhone, plug it in and accept any prompt.
 
 To go back, install the factory disc the same way.
 
